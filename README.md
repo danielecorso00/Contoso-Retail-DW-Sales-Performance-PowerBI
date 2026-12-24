@@ -43,6 +43,21 @@ To make sure the numbers in the dashboard are accurate and consistent, I structu
 
 ---
 
+## SQL Data Validation
+
+To cross-check the Power BI metrics and practice data querying directly on the `customer` and `sales` tables (`SQLite`), I ran the following validation queries (full code available in [`sql-queries/queries.sql`](sql-queries/queries.sql)):
+
+### 1. Top 7 Customers by Total Spend
+![Top 7 Customers](sql-queries/01_top_customers.png)
+
+### 2. Total Spend by Continent
+![Total Spend by Continent](sql-queries/02_revenue_by_continent.png)
+
+### 3. Average Order Line Spend by Country (Female Customers)
+![Average Spend by Country - Female](sql-queries/03_avg_spend_female_country.png)
+
+---
+
 ## Files in this Repository
 * `Contoso_Retail_DW_PowerBI_Project_Daniele_Corso` – Full Power BI Desktop file.
 * `screenshots/` – High-resolution images of the two dashboard pages.
